@@ -1,29 +1,34 @@
-&#x20;\<div align="center">
+<!--
+  Profile README for: https://github.com/danish975
+  Repository name must be: danish975
+  Replace project links only after confirming each repository URL.
+-->
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Md%20Danish&fontSize=46&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1E3A8A,100:0EA5E9\&height=200\&section=header\&text=Md%20Danish\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=35\&animation=fadeIn)" />
+![Profile header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210&section=header&text=Md%20Danish&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn)
+
+<div align="center">
 
 ### Aspiring Software Engineer | Full-Stack Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full-Stack+Web+Developer;DSA+%26+Problem+Solving+Enthusiast;Building+Practical+Software+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Engineering+Student;Full-Stack+Web+Developer;DSA+%26+Problem+Solving+Enthusiast;Building+Practical+Software+Projects)" />
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full-Stack+Web+Developer;DSA+%26+Problem+Solving+Enthusiast;Building+Practical+Software+Projects)
 
-\<p>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-danish975-181717?style=for-the-badge&logo=github)](https://github.com/danish975)
+[![Repositories](https://img.shields.io/badge/My_Repositories-Explore-0A66C2?style=for-the-badge&logo=github)](https://github.com/danish975?tab=repositories)
 
-\</div>
+</div>
 
 ---
 
-\<img align="right" width="290" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Coding animation" />
-
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student at Lovely Professional University.
-- 💻 Interested in Software Development and Full-Stack Engineering.
-- ⚡ Practicing Data Structures and Algorithms using C++.
-- 🌐 Building full-stack applications using React, Next.js and Node.js.
-- 🔧 Exploring backend engineering, Redis, Docker and system design.
-- 🚀 Interested in building scalable and practical software solutions.
+![Coding animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-\<br clear="right"/>
+- 🎓 Computer Science and Engineering student at Lovely Professional University.
+- 💻 Interested in software engineering and full-stack development.
+- ⚡ Practicing Data Structures and Algorithms using C++.
+- 🌐 Building web applications with React, Next.js, Node.js and NestJS.
+- 🔧 Exploring backend engineering, databases, Redis, Docker and system design.
+- 🚀 Enjoy building practical applications and learning how to make them reliable and scalable.
 
 ---
 
@@ -31,19 +36,19 @@
 
 **Programming Languages**
 
-\<img src="[https://skillicons.dev/icons?i=cpp,java,js,ts,python&perline=8](https://skillicons.dev/icons?i=cpp,java,js,ts,python\&perline=8)" />
+![C++](https://skillicons.dev/icons?i=cpp) ![Java](https://skillicons.dev/icons?i=java) ![JavaScript](https://skillicons.dev/icons?i=js) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Python](https://skillicons.dev/icons?i=python)
 
 **Frontend Development**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&perline=8](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind\&perline=8)" />
+![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) ![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
 
 **Backend Development**
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi&perline=8](https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi\&perline=8)" />
+![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![NestJS](https://skillicons.dev/icons?i=nestjs) ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 
-**Database & Tools**
+**Databases, Infrastructure and Tools**
 
-\<img src="[https://skillicons.dev/icons?i=mongodb,redis,docker,git,github,vscode&perline=8](https://skillicons.dev/icons?i=mongodb,redis,docker,git,github,vscode\&perline=8)" />
+![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Redis](https://skillicons.dev/icons?i=redis) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode)
 
 ---
 
@@ -51,61 +56,56 @@
 
 ### 1. PlaceCampus
 
-A multi-role university placement management ecosystem featuring student, faculty, placement and recruiter workflows, evidence verification and mock interviews.
+A multi-role university placement management platform designed around student, faculty, placement-team, recruiter and administrator workflows. The project focuses on placement operations, evidence review and mock-interview experiences.
 
-**Focus:** Full-Stack Development · Role-Based Access Control · Backend Engineering
-
-[View Repository](YOUR_PLACECAMPUS_REPO_URL)
+**Focus areas:** Next.js · NestJS · MongoDB · Role-Based Access Control · Backend Engineering
 
 ### 2. NyayaGPT
 
-A RAG-powered civic and legal intelligence assistant for exploring legal acts, government policies and welfare schemes.
+A RAG-powered civic and legal intelligence assistant that helps users explore legal acts, government policies and welfare schemes using vector search and hybrid retrieval.
 
-**Focus:** Next.js · FastAPI · Vector Search · Hybrid Retrieval
-
-[View Repository](YOUR_NAYAGPT_REPO_URL)
+**Focus areas:** Next.js · FastAPI · Retrieval-Augmented Generation · Vector Search
 
 ### 3. ShipFlow
 
-A logistics and shipment management platform focused on shipment tracking, role-based dashboards and background processing.
+A logistics and shipment management project focused on shipment tracking, role-based operations and asynchronous background processing.
 
-**Focus:** Full-Stack Development · Real-Time Systems · Backend Engineering
+**Focus areas:** Full-Stack Development · Backend Engineering · Real-Time Systems · Background Jobs
 
-[View Repository](YOUR_SHIPFLOW_REPO_URL)
+[![Explore all my repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/danish975?tab=repositories)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=danish975&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true)
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=danish975&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
+![GitHub streak](https://streak-stats.demolab.com?user=danish975&theme=tokyonight&hide_border=true)
 
-\</div>
+</div>
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
+![GitHub contribution snake](https://raw.githubusercontent.com/danish975/danish975/output/github-contribution-grid-snake.gif)
 
-\<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.gif](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.gif)" alt="GitHub contribution snake animation" width="100%" />
-
-\</div>
+> The snake animation appears after the GitHub Actions workflow in `.github/workflows/snake.yml` has run successfully and published the `output` branch. Until then, this image link may show as unavailable.
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### Thanks for visiting my profile! 👋
+**Thanks for visiting my profile!**
 
 *Building, learning and improving one commit at a time.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1E3A8A,100:0EA5E9\&height=100\&section=footer)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=110&section=footer)
 
-\</div>
+</div>
+
 
