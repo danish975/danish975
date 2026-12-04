@@ -21,14 +21,23 @@
 
 ## 👨‍💻 About Me
 
-![Coding animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-
-- 🎓 Computer Science and Engineering student at Lovely Professional University.
-- 💻 Interested in software engineering and full-stack development.
-- ⚡ Practicing Data Structures and Algorithms using C++.
-- 🌐 Building web applications with React, Next.js, Node.js and NestJS.
-- 🔧 Exploring backend engineering, databases, Redis, Docker and system design.
-- 🚀 Enjoy building practical applications and learning how to make them reliable and scalable.
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <ul>
+        <li>🎓 Computer Science and Engineering student at Lovely Professional University.</li>
+        <li>💻 Interested in software engineering and full-stack development.</li>
+        <li>⚡ Practicing Data Structures and Algorithms using C++.</li>
+        <li>🌐 Building web applications with React, Next.js, Node.js and NestJS.</li>
+        <li>🔧 Exploring backend engineering, databases, Redis, Docker and system design.</li>
+        <li>🚀 Enjoy building practical applications and learning how to make them reliable and scalable.</li>
+      </ul>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Animated developer coding at a computer" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -107,5 +116,3 @@ A logistics and shipment management project focused on shipment tracking, role-b
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=110&section=footer)
 
 </div>
-
-
